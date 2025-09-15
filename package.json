@@ -1,0 +1,14 @@
+{
+  "name": "typesafe-todo-list",
+  "version": "1.0.0",
+  "description": "A type-safe to-do list application",
+  "scripts": {
+    "build": "tsc && node copy-files.js",
+    "watch": "tsc --watch",
+    "dev": "npm run build && live-server --open=dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "live-server": "^1.2.2"
+  }
+}

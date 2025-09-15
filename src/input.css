@@ -1,0 +1,79 @@
+
+    @keyframes gradient-x {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .animate-gradient-x {
+      background-size: 200% 200%;
+      animation: gradient-x 6s ease infinite;
+    }
+    @keyframes fade-in {
+      0% { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fade-in 1.2s ease forwards;
+    }
+
+
+    /* Animated rainbow outline for form inputs and buttons */
+    input, select, button:not(.edit-btn):not(.toggle-btn):not(.delete-btn) {
+      position: relative;
+      z-index: 1;
+    }
+
+    input::before, select::before, button:not(.edit-btn):not(.toggle-btn):not(.delete-btn)::before {
+      content: "";
+      position: absolute;
+      inset: -2px; /* outline thickness */
+      border-radius: inherit;
+      padding: 2px;
+      background: linear-gradient(
+        270deg,
+        #ff0080,
+        #7928ca,
+        #2afadf,
+        #ff3c3c,
+        #ff9800,
+        #00f5d4
+      );
+      background-size: 400% 400%;
+      animation: borderGradient 6s ease infinite;
+      -webkit-mask: 
+        linear-gradient(#fff 0 0) content-box, 
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+              mask-composite: exclude;
+      border-radius: inherit;
+      z-index: -1;
+    }
+
+    @keyframes borderGradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Colorful animated background for main container */
+    .colorful-bg {
+      background: linear-gradient(
+        -45deg,
+        #ff9a9e,
+        #fad0c4,
+        #fbc2eb,
+        #a18cd1,
+        #f6d365,
+        #96e6a1,
+        #5ee7df,
+        #b490ca
+      );
+      background-size: 400% 400%;
+      animation: gradientMove 12s ease infinite;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
